@@ -1,0 +1,103 @@
+.page {
+  padding: 2rem 0 4rem;
+  min-height: 100vh;
+}
+
+/* ── Breadcrumb ───────────────────────────────────── */
+.breadcrumb {
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+  margin-bottom: 1.5rem;
+  font-size: 0.875rem;
+}
+
+.breadcrumbLink {
+  color: var(--primary-color);
+  font-weight: 500;
+  text-decoration: none;
+  transition: opacity 0.15s;
+}
+
+.breadcrumbLink:hover {
+  opacity: 0.8;
+  text-decoration: none;
+}
+
+.breadcrumbSep {
+  color: var(--secondary-color);
+}
+
+.breadcrumbCurrent {
+  color: var(--secondary-color);
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  max-width: 20rem;
+}
+
+/* ── Card ─────────────────────────────────────────── */
+.card {
+  background: white;
+  border: 1px solid var(--border-color);
+  border-radius: 16px;
+  overflow: hidden;
+  max-width: 720px;
+}
+
+/* ── Card header / tabs ───────────────────────────── */
+.cardHeader {
+  border-bottom: 1px solid var(--border-color);
+  padding: 0 1.5rem;
+}
+
+.tabGroup {
+  display: flex;
+  gap: 0;
+}
+
+.tab {
+  display: inline-flex;
+  align-items: center;
+  padding: 1rem 1.25rem;
+  font-size: 0.9rem;
+  font-weight: 500;
+  color: var(--secondary-color);
+  text-decoration: none;
+  border-bottom: 2px solid transparent;
+  margin-bottom: -1px;
+  transition: color 0.15s, border-color 0.15s;
+}
+
+.tab:hover {
+  color: var(--text-color);
+  text-decoration: none;
+}
+
+.tabActive {
+  color: var(--primary-color);
+  border-bottom-color: var(--primary-color);
+}
+
+/* ── Card body ────────────────────────────────────── */
+.cardBody {
+  padding: 2rem 1.5rem;
+}
+
+/* ── Dark mode ────────────────────────────────────── */
+@media (prefers-color-scheme: dark) {
+  .card {
+    background: #1e1e1e;
+  }
+}
+
+/* ── Responsive ───────────────────────────────────── */
+@media (max-width: 480px) {
+  .cardBody {
+    padding: 1.25rem 1rem;
+  }
+
+  .breadcrumbCurrent {
+    max-width: 10rem;
+  }
+}
