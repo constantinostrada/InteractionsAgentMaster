@@ -6,17 +6,19 @@ export function Header() {
       <div className="container">
         <nav className={styles.nav}>
           <div className={styles.logo}>
-            <h1>InteractionsAgentMaster</h1>
+            <a href="/">
+              <h1>InteractionsAgentMaster</h1>
+            </a>
           </div>
           <ul className={styles.navLinks}>
             <li>
-              <a href="#features">Features</a>
+              <a href="/#features">Features</a>
             </li>
             <li>
-              <a href="#about">About</a>
+              <a href="/#about">About</a>
             </li>
             <li>
-              <a href="#contact">Contact</a>
+              <a href="/contacts">Contacts</a>
             </li>
           </ul>
         </nav>
