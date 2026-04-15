@@ -74,3 +74,23 @@ export interface ComponentWithChildren {
 export interface ComponentWithClassName {
   className?: string;
 }
+
+// Contact types
+export type ContactStatus = 'active' | 'inactive' | 'pending';
+
+export interface Contact {
+  id: string;
+  firstName: string;
+  lastName: string;
+  email: string;
+  phone?: string;
+  company?: string;
+  role?: string;
+  status: ContactStatus;
+  notes?: string;
+  avatarUrl?: string;
+  createdAt: string;
+  updatedAt: string;
+}
+
+export type ContactFormData = Omit<Contact, 'id' | 'createdAt' | 'updatedAt'>;

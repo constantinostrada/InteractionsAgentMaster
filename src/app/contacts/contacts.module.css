@@ -1,0 +1,207 @@
+.page {
+  padding: 2rem 0 4rem;
+  min-height: 100vh;
+}
+
+/* ── Page header ─────────────────────────────────── */
+.pageHeader {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  margin-bottom: 2rem;
+  gap: 1rem;
+  flex-wrap: wrap;
+}
+
+.title {
+  font-size: 2rem;
+  font-weight: 700;
+  color: var(--text-color);
+}
+
+.subtitle {
+  color: var(--secondary-color);
+  margin-top: 0.25rem;
+  font-size: 0.95rem;
+}
+
+/* ── New-contact button ───────────────────────────── */
+.newButton {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.375rem;
+  padding: 0.625rem 1.25rem;
+  background: var(--primary-color);
+  color: white;
+  border-radius: 8px;
+  font-weight: 500;
+  font-size: 0.95rem;
+  transition: background 0.2s, transform 0.15s;
+  text-decoration: none;
+}
+
+.newButton:hover {
+  background: #0051cc;
+  transform: translateY(-1px);
+  text-decoration: none;
+}
+
+/* ── Contact list ────────────────────────────────── */
+.list {
+  list-style: none;
+  display: flex;
+  flex-direction: column;
+  gap: 0.75rem;
+}
+
+.card {
+  display: flex;
+  align-items: center;
+  gap: 1rem;
+  padding: 1rem 1.25rem;
+  background: white;
+  border: 1px solid var(--border-color);
+  border-radius: 12px;
+  text-decoration: none;
+  color: inherit;
+  transition: box-shadow 0.2s, transform 0.15s;
+}
+
+.card:hover {
+  box-shadow: 0 4px 16px rgba(0, 0, 0, 0.1);
+  transform: translateY(-1px);
+  text-decoration: none;
+}
+
+/* ── Avatar ──────────────────────────────────────── */
+.avatar {
+  flex-shrink: 0;
+  width: 44px;
+  height: 44px;
+  border-radius: 50%;
+  background: var(--primary-color);
+  color: white;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-weight: 600;
+  font-size: 0.9rem;
+  letter-spacing: 0.5px;
+}
+
+/* ── Info ─────────────────────────────────────────── */
+.info {
+  flex: 1;
+  min-width: 0;
+  display: flex;
+  flex-direction: column;
+  gap: 0.125rem;
+}
+
+.name {
+  font-weight: 600;
+  font-size: 0.975rem;
+  color: var(--text-color);
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+
+.meta {
+  font-size: 0.85rem;
+  color: var(--secondary-color);
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+
+/* ── Status badge ────────────────────────────────── */
+.badge {
+  flex-shrink: 0;
+  font-size: 0.75rem;
+  font-weight: 600;
+  text-transform: capitalize;
+  padding: 0.25rem 0.625rem;
+  border-radius: 999px;
+  letter-spacing: 0.3px;
+}
+
+.badge_active {
+  background: #dcfce7;
+  color: #15803d;
+}
+
+.badge_inactive {
+  background: #f1f5f9;
+  color: #64748b;
+}
+
+.badge_pending {
+  background: #fef9c3;
+  color: #a16207;
+}
+
+.chevron {
+  flex-shrink: 0;
+  font-size: 1.25rem;
+  color: var(--secondary-color);
+  line-height: 1;
+}
+
+/* ── Empty state ─────────────────────────────────── */
+.empty {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 1rem;
+  padding: 5rem 2rem;
+  text-align: center;
+}
+
+.emptyIcon {
+  font-size: 3.5rem;
+}
+
+.emptyText {
+  color: var(--secondary-color);
+  font-size: 1.1rem;
+}
+
+/* ── Dark mode ───────────────────────────────────── */
+@media (prefers-color-scheme: dark) {
+  .card {
+    background: #1e1e1e;
+    border-color: var(--border-color);
+  }
+
+  .card:hover {
+    box-shadow: 0 4px 16px rgba(255, 255, 255, 0.08);
+  }
+
+  .badge_active {
+    background: #14532d;
+    color: #86efac;
+  }
+
+  .badge_inactive {
+    background: #1e293b;
+    color: #94a3b8;
+  }
+
+  .badge_pending {
+    background: #422006;
+    color: #fde047;
+  }
+}
+
+/* ── Responsive ──────────────────────────────────── */
+@media (max-width: 600px) {
+  .pageHeader {
+    flex-direction: column;
+    align-items: flex-start;
+  }
+
+  .badge {
+    display: none;
+  }
+}
