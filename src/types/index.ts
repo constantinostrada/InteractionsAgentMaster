@@ -66,6 +66,16 @@ export interface PaginatedResponse<T> {
   };
 }
 
+// Contact type
+export interface Contact {
+  id: string;
+  name: string;
+  email: string;
+  company: string;
+  role: string;
+  createdAt: Date;
+}
+
 // Component prop types
 export interface ComponentWithChildren {
   children: React.ReactNode;
