@@ -1,5 +1,24 @@
 // Common types for the InteractionsAgentMaster application
 
+export interface Contact {
+  id: string;
+  name: string;
+  email: string;
+  company: string;
+  phone: string;
+  createdAt: Date;
+  updatedAt: Date;
+}
+
+export type ContactFormData = Omit<Contact, 'id' | 'createdAt' | 'updatedAt'>;
+
+export interface ContactValidationErrors {
+  name?: string;
+  email?: string;
+  company?: string;
+  phone?: string;
+}
+
 export interface Agent {
   id: string;
   name: string;
